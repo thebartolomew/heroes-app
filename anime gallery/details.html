@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{.Name}} - Details</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<section>
+<div class="container">
+    <a href="/">← Назад в галерею</a>
+    <h1>{{.Name}}</h1>
+
+    <div class="gallery">
+        <div class="item">
+            <img class="detailsImg" src="https://akabab.github.io/superhero-api/api/images/md/{{.Slug}}.jpg" alt="{{.Name}}">
+        </div>
+
+        <div class="stats">
+            <h2>Характеристики:</h2>
+            <ul>
+                <li>Интеллект: {{.Powerstats.Intelligence}}</li>
+                <li>Сила: {{.Powerstats.Strength}}</li>
+            </ul>
+        </div>
+    </div>
+</div>
+</section>
+</body>
+</html>

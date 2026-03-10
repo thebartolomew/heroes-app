@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="icon" href="http://sun9-63.userapi.com/s/v1/ig2/xOflhYJZFsTXkkApzLQ9C-M66BOmNgfwpWQQ3v-3MGHLTRkWJv6tFXbNuzcGQDdubdyjcsiTCJwX9cWWfXJ_U-JH.jpg?size=200x200&quality=96&crop=92,0,692,692&ava=1">
+</head>
+
+<body>
+  
+  <section>
+    <div class="container">
+      <div class="header">
+        <h1>Justice league</h1>
+      </div>
+      <input type="text">
+      <div class="gallery">
+        {{range . }}
+
+        <a href="/hero/{{.Id}}">
+        <div class="item">
+          <img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/md/{{.Slug}}.jpg" alt="{{.Name}}">
+            <h3>{{ .Name }}</h3>
+        </div>
+        {{ end }}
+        </a>
+        
+      </div>
+      </div>
+      </div>
+    </div>
+  </section>
+  <div class='portfolio'>
+  </div>
+</body>
+
+</html>
